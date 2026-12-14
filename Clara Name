@@ -5,7 +5,7 @@
 
 #claraking p{
 color: yellow;
-font-family: cursive;
+font-family: verdana;
 font-size: 13px;
 font-weight: bold;
 }
